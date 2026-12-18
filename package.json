@@ -1,7 +1,7 @@
 {
   "name": "notor",
   "version": "0.1.0",
-  "description": "Minimal macOS note-taking & PKM app \u2014 plain markdown, native speed, beautiful by default.",
+  "description": "Minimal macOS note-taking & PKM app — plain markdown, native speed, beautiful by default.",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -68,7 +68,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "jsdom": "^30.1.3",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^5.1.0"
   },
   "engines": {
@@ -78,7 +78,7 @@
   "packageManager": "pnpm@9.15.0",
   "pnpm": {
     "overrides": {
-      "minimatch": ">=11.0.1"
+      "minimatch": ">=11.0.8"
     }
   }
 }
